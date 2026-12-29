@@ -1,0 +1,42 @@
+{
+ "diperbarui": "2026-12-29T17:08+08:00",
+ "sumber": "Yahoo Finance (tertunda ±10 menit)",
+ "catatan": "Perubahan dari penutupan sesi sebelumnya. Data, bukan rekomendasi.",
+ "data": {
+  "BZ=F": {
+   "nama": "Minyak Brent",
+   "harga": 88.7,
+   "penutupan_sebelumnya": 87.99,
+   "ubah_persen": 0.81,
+   "waktu_harga": "2026-12-29T16:58+08:00"
+  },
+  "GC=F": {
+   "nama": "Emas",
+   "harga": 3628.0,
+   "penutupan_sebelumnya": 3603.1,
+   "ubah_persen": 0.69,
+   "waktu_harga": "2026-12-29T16:58+08:00"
+  },
+  "HG=F": {
+   "nama": "Tembaga",
+   "harga": 5.5,
+   "penutupan_sebelumnya": 5.4535,
+   "ubah_persen": 0.85,
+   "waktu_harga": "2026-12-29T16:58+08:00"
+  },
+  "IDR=X": {
+   "nama": "USD/IDR",
+   "harga": 18460.0,
+   "penutupan_sebelumnya": 18458.0,
+   "ubah_persen": 0.01,
+   "waktu_harga": "2026-12-29T16:35+08:00"
+  },
+  "DX-Y.NYB": {
+   "nama": "Indeks dolar AS",
+   "harga": 106.342,
+   "penutupan_sebelumnya": 106.4,
+   "ubah_persen": -0.05,
+   "waktu_harga": "2026-12-29T16:58+08:00"
+  }
+ }
+}
