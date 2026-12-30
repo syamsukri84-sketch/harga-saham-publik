@@ -1,56 +1,56 @@
 {
- "diperbarui": "2026-12-30T13:00+08:00",
+ "diperbarui": "2026-12-30T15:50+08:00",
  "sumber": "Yahoo Finance (tertunda ±10 menit)",
  "catatan": "Perubahan dari penutupan sesi sebelumnya. Data, bukan rekomendasi.",
  "data": {
   "BZ=F": {
    "nama": "Minyak Brent",
-   "harga": 86.03,
+   "harga": 86.11,
    "penutupan_sebelumnya": 87.18,
-   "ubah_persen": -1.32,
-   "waktu_harga": "2026-12-30T12:50+08:00"
+   "ubah_persen": -1.23,
+   "waktu_harga": "2026-12-30T15:37+08:00"
   },
   "GC=F": {
    "nama": "Emas",
-   "harga": 3563.7,
+   "harga": 3569.7,
    "penutupan_sebelumnya": 3564.2,
-   "ubah_persen": -0.01,
-   "waktu_harga": "2026-12-30T12:50+08:00"
+   "ubah_persen": 0.15,
+   "waktu_harga": "2026-12-30T15:40+08:00"
   },
   "HG=F": {
    "nama": "Tembaga",
-   "harga": 5.4425,
+   "harga": 5.4795,
    "penutupan_sebelumnya": 5.4355,
-   "ubah_persen": 0.13,
-   "waktu_harga": "2026-12-30T12:50+08:00"
+   "ubah_persen": 0.81,
+   "waktu_harga": "2026-12-30T15:39+08:00"
   },
   "IDR=X": {
    "nama": "USD/IDR",
    "harga": 18485.0,
    "penutupan_sebelumnya": 18458.0,
    "ubah_persen": 0.15,
-   "waktu_harga": "2026-12-30T12:58+08:00"
+   "waktu_harga": "2026-12-30T15:29+08:00"
   },
   "DX-Y.NYB": {
    "nama": "Indeks dolar AS",
-   "harga": 106.726,
+   "harga": 106.78,
    "penutupan_sebelumnya": 106.806,
-   "ubah_persen": -0.07,
-   "waktu_harga": "2026-12-30T12:50+08:00"
+   "ubah_persen": -0.02,
+   "waktu_harga": "2026-12-30T15:40+08:00"
   },
   "SARIDR=X": {
    "nama": "SAR/IDR (riyal Saudi, dihitung dari USD/IDR ÷ USD/SAR)",
-   "harga": 4928.02,
+   "harga": 4926.71,
    "penutupan_sebelumnya": 4919.51,
-   "ubah_persen": 0.17,
-   "waktu_harga": "2026-12-30T12:58+08:00"
+   "ubah_persen": 0.15,
+   "waktu_harga": "2026-12-30T15:29+08:00"
   },
   "SAR=X": {
    "nama": "USD/SAR",
-   "harga": 3.751,
+   "harga": 3.752,
    "penutupan_sebelumnya": 3.752,
-   "ubah_persen": -0.03,
-   "waktu_harga": "2026-12-30T12:41+08:00"
+   "ubah_persen": 0.0,
+   "waktu_harga": "2026-12-30T14:26+08:00"
   }
  }
 }
