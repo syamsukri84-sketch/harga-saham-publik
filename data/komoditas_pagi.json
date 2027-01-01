@@ -1,56 +1,56 @@
 {
- "diperbarui": "2026-12-31T15:53+08:00",
+ "diperbarui": "2027-01-01T09:10+08:00",
  "sumber": "Yahoo Finance (tertunda ±10 menit)",
  "catatan": "Perubahan dari penutupan sesi sebelumnya. Data, bukan rekomendasi.",
  "data": {
   "BZ=F": {
    "nama": "Minyak Brent",
-   "harga": 87.86,
-   "penutupan_sebelumnya": 87.18,
-   "ubah_persen": 0.78,
-   "waktu_harga": "2026-12-31T15:04+08:00"
+   "harga": 90.26,
+   "penutupan_sebelumnya": 84.32,
+   "ubah_persen": 7.04,
+   "waktu_harga": "2027-01-01T05:59+08:00"
   },
   "GC=F": {
    "nama": "Emas",
-   "harga": 3581.4,
-   "penutupan_sebelumnya": 3564.2,
-   "ubah_persen": 0.48,
-   "waktu_harga": "2026-12-31T15:04+08:00"
+   "harga": 3588.9,
+   "penutupan_sebelumnya": 3533.6,
+   "ubah_persen": 1.56,
+   "waktu_harga": "2027-01-01T05:59+08:00"
   },
   "HG=F": {
    "nama": "Tembaga",
-   "harga": 6.272,
-   "penutupan_sebelumnya": 5.4355,
-   "ubah_persen": 15.39,
-   "waktu_harga": "2026-12-31T15:04+08:00"
+   "harga": 6.026,
+   "penutupan_sebelumnya": 5.4795,
+   "ubah_persen": 9.97,
+   "waktu_harga": "2027-01-01T05:59+08:00"
   },
   "IDR=X": {
    "nama": "USD/IDR",
-   "harga": 18460.0,
-   "penutupan_sebelumnya": 18458.0,
-   "ubah_persen": 0.01,
-   "waktu_harga": "2026-12-31T15:33+08:00"
+   "harga": 18491.0,
+   "penutupan_sebelumnya": 18491.0,
+   "ubah_persen": 0.0,
+   "waktu_harga": "2027-01-01T07:18+08:00"
   },
   "DX-Y.NYB": {
    "nama": "Indeks dolar AS",
-   "harga": 107.122,
-   "penutupan_sebelumnya": 107.0,
-   "ubah_persen": 0.11,
-   "waktu_harga": "2026-12-31T15:43+08:00"
+   "harga": 107.447,
+   "penutupan_sebelumnya": 107.44,
+   "ubah_persen": 0.01,
+   "waktu_harga": "2027-01-01T07:00+08:00"
   },
   "SARIDR=X": {
    "nama": "SAR/IDR (riyal Saudi, dihitung dari USD/IDR ÷ USD/SAR)",
-   "harga": 4918.08,
-   "penutupan_sebelumnya": 4917.54,
-   "ubah_persen": 0.01,
-   "waktu_harga": "2026-12-31T15:33+08:00"
+   "harga": 4927.52,
+   "penutupan_sebelumnya": 4927.52,
+   "ubah_persen": 0.0,
+   "waktu_harga": "2027-01-01T07:18+08:00"
   },
   "SAR=X": {
    "nama": "USD/SAR",
-   "harga": 3.7535,
-   "penutupan_sebelumnya": 3.7535,
+   "harga": 3.7526,
+   "penutupan_sebelumnya": 3.7526,
    "ubah_persen": 0.0,
-   "waktu_harga": "2026-12-31T15:50+08:00"
+   "waktu_harga": "2027-01-01T00:39+08:00"
   }
  }
 }
