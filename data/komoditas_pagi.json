@@ -1,5 +1,5 @@
 {
- "diperbarui": "2027-01-01T09:10+08:00",
+ "diperbarui": "2027-01-01T16:05+08:00",
  "sumber": "Yahoo Finance (tertunda ±10 menit)",
  "catatan": "Perubahan dari penutupan sesi sebelumnya. Data, bukan rekomendasi.",
  "data": {
@@ -26,10 +26,10 @@
   },
   "IDR=X": {
    "nama": "USD/IDR",
-   "harga": 18491.0,
+   "harga": 18418.0,
    "penutupan_sebelumnya": 18491.0,
-   "ubah_persen": 0.0,
-   "waktu_harga": "2027-01-01T07:18+08:00"
+   "ubah_persen": -0.39,
+   "waktu_harga": "2027-01-01T15:37+08:00"
   },
   "DX-Y.NYB": {
    "nama": "Indeks dolar AS",
@@ -40,10 +40,10 @@
   },
   "SARIDR=X": {
    "nama": "SAR/IDR (riyal Saudi, dihitung dari USD/IDR ÷ USD/SAR)",
-   "harga": 4927.52,
+   "harga": 4908.06,
    "penutupan_sebelumnya": 4927.52,
-   "ubah_persen": 0.0,
-   "waktu_harga": "2027-01-01T07:18+08:00"
+   "ubah_persen": -0.39,
+   "waktu_harga": "2027-01-01T15:37+08:00"
   },
   "SAR=X": {
    "nama": "USD/SAR",
